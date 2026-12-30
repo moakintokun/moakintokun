@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Mololuwa Akintokun 👋
 
-<!--
-**mololuwa2001-arch/mololuwa2001-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Data Engineer
 
-Here are some ideas to get you started:
+- 🎓 MSc Finance and Investment
+- 📊 Passionate about Data Analytics and Data Engineering
+- 💻 Skilled in Python, SQL, Power BI,  Excel, AWS, Azure, Databricks, Snowflake and dbt
+- 🚀 Interested in building scalable data pipelines and delivering business insights
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect With 
+- mololuwa2001@gmail.com
+
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/mololuwaakintokun)
